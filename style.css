@@ -1,4 +1,4 @@
-body {
+      body {
         font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
         margin: 0;
         padding: 0;
@@ -33,8 +33,16 @@ body {
         transition: 0.3s;
       }
       .join-rcrp:hover {
-        background-color: white;
-        color: white;
+        background-color: #1c1c1e;
+        color: #94182d;
+        border: 2px solid #94182d;
+      }
+
+        .contact:hover {
+        background-color: #1c1c1e;
+        color: #94182d;
+        border: 2px solid #94182d;
+        text-decoration: none;
       }
       .container {
         padding: 40px 20px;
