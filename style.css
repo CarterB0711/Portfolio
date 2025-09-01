@@ -1,4 +1,4 @@
-      body {
+body {
         font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
         margin: 0;
         padding: 0;
@@ -19,30 +19,22 @@
         text-align: center;
         box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
       }
-      .join-rcrp {
+      .join-ocso {
         margin-top: 20px;
         font-size: 1.1em;
         background-color: #1c1c1e;
         color: #fcfcfc;
         display: inline-block;
         padding: 10px 20px;
-        border: 2px solid #ffffff;
+        border: 2px solid #fcfcfc;
         border-radius: 25px;
         text-decoration: none;
         font-weight: bold;
         transition: 0.3s;
       }
-      .join-rcrp:hover {
-        background-color: #1c1c1e;
-        color: #94182d;
-        border: 2px solid #94182d;
-      }
-
-        .contact:hover {
-        background-color: #1c1c1e;
-        color: #94182d;
-        border: 2px solid #94182d;
-        text-decoration: none;
+      .join-ocso:hover {
+        background-color: #362d26;
+        color: white;
       }
       .container {
         padding: 40px 20px;
